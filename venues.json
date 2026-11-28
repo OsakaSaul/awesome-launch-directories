@@ -266,6 +266,20 @@
   "platform": "web"
  },
  {
+  "name": "MEDIAPRONET",
+  "url": "https://mediapronet.com/",
+  "fit_categories": [
+   "directory"
+  ],
+  "audience": null,
+  "cost": "free_with_badge",
+  "self_promotion": "yes",
+  "dofollow": false,
+  "last_verified": "2026-11-28",
+  "purpose": "general",
+  "platform": "web"
+ },
+ {
   "name": "MicroLaunch",
   "url": "https://microlaunch.net/",
   "fit_categories": [
