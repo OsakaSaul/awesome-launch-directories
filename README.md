@@ -56,6 +56,7 @@ Directories that list AI products by category.
 | [There's An AI For That](https://theresanaiforthat.com) | not checked | Free | Yes | no | 2026-08-06 |
 | [TheSaaSDir](https://thesaasdir.com) | not checked | Free | Yes | yes | 2026-08-06 |
 | [Vibe Coding Tools](https://vibecoding.app/tools) | not checked | Free | Yes | no | 2026-08-06 |
+| [ToolWorthy](https://www.toolworthy.ai/) | People comparing AI software by task and industry | Paid maker submissions ($49/$99); free browsing | Yes, via editorial review | not checked | 2026-12-02 |
 
 ## Software review sites
 
