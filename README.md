@@ -74,6 +74,7 @@ Evergreen directories of startups and SaaS products.
 | --- | --- | --- | --- | --- | --- |
 | [SaaSHub](https://www.saashub.com/) | Cold readers scanning categories | not checked | Yes | not checked | 2026-08-06 |
 | [Startup Stash](https://startupstash.com/) | Cold readers scanning categories | Free | Yes | not checked | 2026-08-06 |
+| [RadarMakers](https://radarmakers.com/) | Indie makers and early adopters browsing new launches | Free | Yes | no (nofollow ugc by default) | 2026-12-04 |
 
 ## Founder networks
 
