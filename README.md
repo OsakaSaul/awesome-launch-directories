@@ -39,6 +39,7 @@ Sites built for launch day: a daily or weekly feed of new products.
 | [Smol Launch](https://smollaunch.com) | not checked | not checked | Yes | yes | 2026-08-06 |
 | [Startup Fame](https://startupfa.me) | not checked | Free with a badge | Yes | yes | 2026-08-06 |
 | [StartupBase](https://startupbase.io) | not checked | Free | Yes | yes | 2026-08-06 |
+| [The Launch Directory](https://thelaunchdirectory.com) | not checked | Free with a backlink (paid options) | Yes | no on free listings (yes after a top-3 week, or paid) | 2026-12-24 |
 | [Tiny Launch](https://tinylaunch.com) | not checked | Free, paid options | Yes | yes | 2026-08-06 |
 | [Turbo0](https://turbo0.com) | not checked | Free | Yes | yes | 2026-08-06 |
 | [Uneed.best](https://uneed.best/) | Cold readers scanning categories | Free, paid options | Yes | not checked | 2026-08-06 |
