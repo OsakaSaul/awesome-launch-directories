@@ -29,6 +29,21 @@
   "platform": "web"
  },
  {
+  "name": "CodeTrendy",
+  "url": "https://codetrendy.com/",
+  "fit_categories": [
+   "directory",
+   "saas"
+  ],
+  "audience": null,
+  "cost": "free_with_badge",
+  "self_promotion": "yes",
+  "dofollow": false,
+  "last_verified": "2026-12-25",
+  "purpose": "general",
+  "platform": "web"
+ },
+ {
   "name": "CoFoundersLab",
   "url": "https://cofounderslab.com/",
   "fit_categories": [

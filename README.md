@@ -11,7 +11,7 @@ A cell that says "not checked" means that fact has not been verified yet. It is 
 - [Launch platforms](#launch-platforms) (20)
 - [AI tool directories](#ai-tool-directories) (7)
 - [Software review sites](#software-review-sites) (2)
-- [Startup directories](#startup-directories) (2)
+- [Startup directories](#startup-directories) (3)
 - [Founder networks](#founder-networks) (3)
 - [Product Hunt support groups](#product-hunt-support-groups) (7)
 - [Founder communities](#founder-communities) (13)
@@ -72,6 +72,7 @@ Evergreen directories of startups and SaaS products.
 
 | Name | Audience | Free or paid | Self-promotion allowed | Dofollow | Last verified |
 | --- | --- | --- | --- | --- | --- |
+| [CodeTrendy](https://codetrendy.com/) | not checked | Free with a badge | Yes | no | 2026-12-25 |
 | [SaaSHub](https://www.saashub.com/) | Cold readers scanning categories | not checked | Yes | not checked | 2026-08-06 |
 | [Startup Stash](https://startupstash.com/) | Cold readers scanning categories | Free | Yes | not checked | 2026-08-06 |
 
